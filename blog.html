@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog</title>
+    <link rel="stylesheet" href="style/blog.css">
+</head>
+<body>
+     <!-- NAVBAR -->
+<nav class="navbar">
+    <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" class="logo" alt="Logo">
+
+    <ul class="nav-links">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="Blog.html" class="active">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn">Get Started</a></li>
+    </ul>
+</nav>
+
+
+
+ <div class="container">
+        <div class="header">
+            <h1>Financial Insights & Education</h1>
+            <p>Our blog provides practical insights, market updates, and expert financial advice to help you stay informed.</p>
+        </div>
+
+        <div class="filter-btns">
+            <button onclick="filterPosts('all')">All</button>
+            <button onclick="filterPosts('investment')">Investment</button>
+            <button onclick="filterPosts('planning')">Planning</button>
+            <button onclick="filterPosts('tax')">Tax</button>
+            <button onclick="filterPosts('business')">Business</button>
+        </div>
+
+        <div class="blog-posts">
+            <!-- Investment Post -->
+            <div class="blog-card investment">
+                
+                <div class="content">
+                    <div class="category">Investment</div>
+                    <h3>Understanding Market Volatility</h3>
+                    <p>Navigate market fluctuations with confidence by understanding the causes of volatility and how to protect your investments.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Planning Post -->
+            <div class="blog-card planning">
+                
+                <div class="content">
+                    <div class="category">Planning</div>
+                    <h3>Managing Personal Debt Effectively</h3>
+                    <p>Practical approaches to tackle debt, improve your credit score, and regain control of your financial situation.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Tax Post -->
+            <div class="blog-card tax">
+                
+                <div class="content">
+                    <div class="category">Tax</div>
+                    <h3>Essential Tax Strategies for Small Businesses</h3>
+                    <p>Essential tax strategies every small business owner should know to maximize deductions and minimize tax liability legally.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Business Post -->
+            <div class="blog-card business">
+                
+                <div class="content">
+                    <div class="category">Business</div>
+                    <h3>Building a Strong Business Budget</h3>
+                    <p>Learn how to create and maintain an effective business budget that drives growth and ensures financial stability.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ <!-- Stay Informed Section -->
+    <div class="stay-informed-section">
+        <h2>Stay Informed</h2>
+        <p>We believe informed clients make better financial decisions. Visit our blog regularly for updates and expert insights.</p>
+        
+        <div>
+            <input type="email" class="email-input" placeholder="Enter your email" id="email">
+            <button class="subscribe-btn" onclick="subscribe()">Subscribe</button>
+        </div>
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div>
+      <div class="logo-box">🛡️</div>
+      <p>
+        Empowering smart financial decisions through expertise, transparency, and trust.
+      </p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+    </div>
+
+    <div>
+      <h3>Services</h3>
+      <a href="services.html">Investment Advisory</a>
+      <a href="services.html">Financial Planning</a>
+      <a href="services.html">Business Consulting</a>
+      <a href="services.html">Tax Advisory</a>
+    </div>
+
+    <div>
+      <h3>Contact Info</h3>
+      <p>📞 +1 (555) 123-4567</p>
+      <p>✉️ info@financeco.com</p>
+      <p>📍 123 Financial District, NY 10004</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div>© 2026 Finance Company. All rights reserved.</div>
+    <div>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Disclaimer</a>
+      <a href="#">Powered by Readdy</a>
+    </div>
+  </div>
+</footer>
+
+
+    <script src="blog.js"></script>
+</body>
+</html>
